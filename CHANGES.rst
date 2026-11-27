@@ -4,7 +4,7 @@ Changes
 =======
 
 0.11.10 - 2026-11-17
--------------------
+--------------------
 
 - Allow more permissive const names in ROS1 message definitions `#141`_
 
