@@ -3,6 +3,14 @@
 Changes
 =======
 
+0.11.11 - 2026-11-27
+--------------------
+
+- Prevent denial of service from crafted ROS1 sequences of zero-size messages `#142`_
+
+.. _#142: https://gitlab.com/ternaris/rosbags/issues/142
+
+
 0.11.10 - 2026-11-17
 --------------------
 
